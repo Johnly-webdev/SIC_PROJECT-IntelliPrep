@@ -30,7 +30,7 @@ Students preparing for university semester exams and competitive tests face seve
         │
         ▼
 [Interactive Streamlit Web Dashboard]       ──► Displays Strategy, Weight Chart & Top-K Resources
-
+```
 
 IntelliPrep/
 ├── data/
