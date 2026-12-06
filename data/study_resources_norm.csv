@@ -1,0 +1,201 @@
+resource_id,title,subject,type,exam_frequency,est_time_clean,difficulty,user_rating,exam_frequency_norm,time_inv_norm,difficulty_inv_norm,difficulty_norm,rating_norm
+RES-001,CPU Scheduling - Video Lecture,Operating Systems,Video Lecture,4.0,30.0,2,4.5,0.3333,0.8824,0.75,0.25,0.7222
+RES-002,Normalization (1NF-BCNF) - Past Year Question Bank,DBMS,Past Year Question Bank,2.0,30.0,2,4.1,0.1111,0.8824,0.75,0.25,0.5
+RES-003,Prompt Engineering - Revision Notes,Generative AI & ML,Revision Notes,8.0,45.0,1,4.6,0.7778,0.7941,1.0,0.0,0.7778
+RES-004,Binary Search Trees - Past Year Question Bank,Data Structures & Algorithms,Past Year Question Bank,6.0,90.0,1,3.8,0.5556,0.5294,1.0,0.0,0.3333
+RES-005,ER Modeling - Past Year Question Bank,DBMS,Past Year Question Bank,7.0,15.0,5,3.7,0.6667,0.9706,0.0,1.0,0.2778
+RES-006,Dynamic Programming - Past Year Question Bank,Data Structures & Algorithms,Past Year Question Bank,4.0,45.0,1,4.7,0.3333,0.7941,1.0,0.0,0.8333
+RES-007,TCP/IP & OSI Model - Video Lecture,Computer Networks,Video Lecture,6.0,30.0,3,4.5,0.5556,0.8824,0.5,0.5,0.7222
+RES-008,RAG Pipelines - Revision Notes,Generative AI & ML,Revision Notes,8.0,90.0,3,5.0,0.7778,0.5294,0.5,0.5,1.0
+RES-009,Deadlocks & Banker's Algorithm - Past Year Question Bank,Operating Systems,Past Year Question Bank,6.0,90.0,3,3.3,0.5556,0.5294,0.5,0.5,0.0556
+RES-010,Greedy Algorithms - Mock Test,Data Structures & Algorithms,Mock Test,8.0,20.0,3,3.5,0.7778,0.9412,0.5,0.5,0.1667
+RES-011,ER Modeling - Mock Test,DBMS,Mock Test,6.0,30.0,2,4.15,0.5556,0.8824,0.75,0.25,0.5278
+RES-012,Greedy Algorithms - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,2.0,90.0,4,4.3,0.1111,0.5294,0.25,0.75,0.6111
+RES-013,CPU Scheduling - Formula Cheat Sheet,Operating Systems,Formula Cheat Sheet,5.0,60.0,1,4.15,0.4444,0.7059,1.0,0.0,0.5278
+RES-014,Network Security - Revision Notes,Computer Networks,Revision Notes,9.0,15.0,3,4.7,0.8889,0.9706,0.5,0.5,0.8333
+RES-015,Sorting & Hashing - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,1.0,60.0,4,3.2,0.0,0.7059,0.25,0.75,0.0
+RES-016,TCP/IP & OSI Model - Past Year Question Bank,Computer Networks,Past Year Question Bank,4.0,15.0,1,4.5,0.3333,0.9706,1.0,0.0,0.7222
+RES-017,Graph Traversals - Mock Test,Data Structures & Algorithms,Mock Test,9.0,20.0,3,4.1,0.8889,0.9412,0.5,0.5,0.5
+RES-018,Binary Search Trees - Mock Test,Data Structures & Algorithms,Mock Test,6.0,120.0,5,4.0,0.5556,0.3529,0.0,1.0,0.4444
+RES-019,RAG Pipelines - Formula Cheat Sheet,Generative AI & ML,Formula Cheat Sheet,6.0,10.0,1,4.5,0.5556,1.0,1.0,0.0,0.7222
+RES-020,IP Subnetting - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,4.0,45.0,4,3.6,0.3333,0.7941,0.25,0.75,0.2222
+RES-021,SQL Joins & Subqueries - Mock Test,DBMS,Mock Test,7.0,30.0,1,3.4,0.6667,0.8824,1.0,0.0,0.1111
+RES-022,CPU Scheduling - Past Year Question Bank,Operating Systems,Past Year Question Bank,7.0,60.0,1,3.6,0.6667,0.7059,1.0,0.0,0.2222
+RES-023,DHCP & DNS - Revision Notes,Computer Networks,Revision Notes,6.0,120.0,5,3.4,0.5556,0.3529,0.0,1.0,0.1111
+RES-024,Deadlocks & Banker's Algorithm - Revision Notes,Operating Systems,Revision Notes,7.0,120.0,4,3.6,0.6667,0.3529,0.25,0.75,0.2222
+RES-025,ACID & Transactions - Mock Test,DBMS,Mock Test,5.0,90.0,5,4.4,0.4444,0.5294,0.0,1.0,0.6667
+RES-026,Virtual Memory - Formula Cheat Sheet,Operating Systems,Formula Cheat Sheet,1.0,60.0,1,3.3,0.0,0.7059,1.0,0.0,0.0556
+RES-027,Virtual Memory - Past Year Question Bank,Operating Systems,Past Year Question Bank,3.0,15.0,5,3.3,0.2222,0.9706,0.0,1.0,0.0556
+RES-028,RAG Pipelines - Formula Cheat Sheet,Generative AI & ML,Formula Cheat Sheet,10.0,10.0,5,3.3,1.0,1.0,0.0,1.0,0.0556
+RES-029,TCP/IP & OSI Model - Video Lecture,Computer Networks,Video Lecture,4.0,45.0,4,3.4,0.3333,0.7941,0.25,0.75,0.1111
+RES-030,CPU Scheduling - Mock Test,Operating Systems,Mock Test,10.0,15.0,1,4.2,1.0,0.9706,1.0,0.0,0.5556
+RES-031,Deadlocks & Banker's Algorithm - Video Lecture,Operating Systems,Video Lecture,5.0,20.0,4,4.7,0.4444,0.9412,0.25,0.75,0.8333
+RES-032,Transformers & Attention - Formula Cheat Sheet,Generative AI & ML,Formula Cheat Sheet,5.0,15.0,2,3.7,0.4444,0.9706,0.75,0.25,0.2778
+RES-033,Network Security - Revision Notes,Computer Networks,Revision Notes,6.0,30.0,3,4.1,0.5556,0.8824,0.5,0.5,0.5
+RES-034,ACID & Transactions - Past Year Question Bank,DBMS,Past Year Question Bank,1.0,60.0,2,4.3,0.0,0.7059,0.75,0.25,0.6111
+RES-035,ER Modeling - Past Year Question Bank,DBMS,Past Year Question Bank,2.0,15.0,2,4.2,0.1111,0.9706,0.75,0.25,0.5556
+RES-036,Dynamic Programming - Video Lecture,Data Structures & Algorithms,Video Lecture,6.0,10.0,3,3.6,0.5556,1.0,0.5,0.5,0.2222
+RES-037,ER Modeling - Revision Notes,DBMS,Revision Notes,4.0,20.0,2,4.8,0.3333,0.9412,0.75,0.25,0.8889
+RES-038,SQL Joins & Subqueries - Video Lecture,DBMS,Video Lecture,3.0,15.0,4,4.8,0.2222,0.9706,0.25,0.75,0.8889
+RES-039,ACID & Transactions - Video Lecture,DBMS,Video Lecture,4.0,30.0,1,4.4,0.3333,0.8824,1.0,0.0,0.6667
+RES-040,Routing Protocols (RIP/OSPF) - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,7.0,180.0,3,4.9,0.6667,0.0,0.5,0.5,0.9444
+RES-041,IP Subnetting - Past Year Question Bank,Computer Networks,Past Year Question Bank,10.0,90.0,3,4.5,1.0,0.5294,0.5,0.5,0.7222
+RES-042,ER Modeling - Revision Notes,DBMS,Revision Notes,5.0,10.0,4,3.2,0.4444,1.0,0.25,0.75,0.0
+RES-043,Binary Search Trees - Mock Test,Data Structures & Algorithms,Mock Test,2.0,60.0,5,3.8,0.1111,0.7059,0.0,1.0,0.3333
+RES-044,DHCP & DNS - Video Lecture,Computer Networks,Video Lecture,7.0,45.0,5,3.4,0.6667,0.7941,0.0,1.0,0.1111
+RES-045,Sorting & Hashing - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,5.0,90.0,5,4.7,0.4444,0.5294,0.0,1.0,0.8333
+RES-046,CNN Fine-Tuning - Mock Test,Generative AI & ML,Mock Test,8.0,120.0,2,4.1,0.7778,0.3529,0.75,0.25,0.5
+RES-047,Page Replacement - Formula Cheat Sheet,Operating Systems,Formula Cheat Sheet,10.0,60.0,1,4.7,1.0,0.7059,1.0,0.0,0.8333
+RES-048,Graph Traversals - Past Year Question Bank,Data Structures & Algorithms,Past Year Question Bank,1.0,30.0,4,4.3,0.0,0.8824,0.25,0.75,0.6111
+RES-049,RAG Pipelines - Mock Test,Generative AI & ML,Mock Test,8.0,90.0,2,3.5,0.7778,0.5294,0.75,0.25,0.1667
+RES-050,Semaphores & Synchronization - Revision Notes,Operating Systems,Revision Notes,3.0,180.0,4,3.3,0.2222,0.0,0.25,0.75,0.0556
+RES-051,ER Modeling - Formula Cheat Sheet,DBMS,Formula Cheat Sheet,10.0,60.0,4,4.3,1.0,0.7059,0.25,0.75,0.6111
+RES-052,Prompt Engineering - Revision Notes,Generative AI & ML,Revision Notes,8.0,120.0,3,4.6,0.7778,0.3529,0.5,0.5,0.7778
+RES-053,SQL Joins & Subqueries - Video Lecture,DBMS,Video Lecture,8.0,15.0,3,3.6,0.7778,0.9706,0.5,0.5,0.2222
+RES-054,Graph Traversals - Mock Test,Data Structures & Algorithms,Mock Test,3.0,30.0,1,3.9,0.2222,0.8824,1.0,0.0,0.3889
+RES-055,Indexing & B+ Trees - Formula Cheat Sheet,DBMS,Formula Cheat Sheet,1.0,90.0,4,3.2,0.0,0.5294,0.25,0.75,0.0
+RES-056,ER Modeling - Formula Cheat Sheet,DBMS,Formula Cheat Sheet,10.0,30.0,4,4.15,1.0,0.8824,0.25,0.75,0.5278
+RES-057,SQL Joins & Subqueries - Mock Test,DBMS,Mock Test,3.0,180.0,1,4.8,0.2222,0.0,1.0,0.0,0.8889
+RES-058,SQL Joins & Subqueries - Mock Test,DBMS,Mock Test,3.0,10.0,3,3.9,0.2222,1.0,0.5,0.5,0.3889
+RES-059,ACID & Transactions - Mock Test,DBMS,Mock Test,5.0,15.0,4,3.2,0.4444,0.9706,0.25,0.75,0.0
+RES-060,CPU Scheduling - Past Year Question Bank,Operating Systems,Past Year Question Bank,4.0,30.0,1,4.3,0.3333,0.8824,1.0,0.0,0.6111
+RES-061,Greedy Algorithms - Video Lecture,Data Structures & Algorithms,Video Lecture,6.0,20.0,5,4.3,0.5556,0.9412,0.0,1.0,0.6111
+RES-062,IP Subnetting - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,1.0,45.0,5,4.4,0.0,0.7941,0.0,1.0,0.6667
+RES-063,Virtual Memory - Revision Notes,Operating Systems,Revision Notes,6.0,45.0,5,4.6,0.5556,0.7941,0.0,1.0,0.7778
+RES-064,Prompt Engineering - Video Lecture,Generative AI & ML,Video Lecture,2.0,180.0,3,3.2,0.1111,0.0,0.5,0.5,0.0
+RES-065,DHCP & DNS - Revision Notes,Computer Networks,Revision Notes,7.0,20.0,5,4.9,0.6667,0.9412,0.0,1.0,0.9444
+RES-066,Indexing & B+ Trees - Mock Test,DBMS,Mock Test,10.0,45.0,3,4.7,1.0,0.7941,0.5,0.5,0.8333
+RES-067,Greedy Algorithms - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,10.0,90.0,3,3.3,1.0,0.5294,0.5,0.5,0.0556
+RES-068,Routing Protocols (RIP/OSPF) - Video Lecture,Computer Networks,Video Lecture,10.0,45.0,5,3.2,1.0,0.7941,0.0,1.0,0.0
+RES-069,ER Modeling - Revision Notes,DBMS,Revision Notes,8.0,120.0,4,4.6,0.7778,0.3529,0.25,0.75,0.7778
+RES-070,Network Security - Video Lecture,Computer Networks,Video Lecture,8.0,180.0,5,3.8,0.7778,0.0,0.0,1.0,0.3333
+RES-071,ACID & Transactions - Video Lecture,DBMS,Video Lecture,5.0,30.0,1,4.5,0.4444,0.8824,1.0,0.0,0.7222
+RES-072,Graph Traversals - Revision Notes,Data Structures & Algorithms,Revision Notes,8.0,45.0,5,5.0,0.7778,0.7941,0.0,1.0,1.0
+RES-073,Binary Search Trees - Revision Notes,Data Structures & Algorithms,Revision Notes,6.0,20.0,3,3.2,0.5556,0.9412,0.5,0.5,0.0
+RES-074,CNN Fine-Tuning - Revision Notes,Generative AI & ML,Revision Notes,8.0,15.0,1,4.2,0.7778,0.9706,1.0,0.0,0.5556
+RES-075,Page Replacement - Mock Test,Operating Systems,Mock Test,2.0,15.0,4,4.1,0.1111,0.9706,0.25,0.75,0.5
+RES-076,CNN Fine-Tuning - Past Year Question Bank,Generative AI & ML,Past Year Question Bank,4.0,15.0,5,4.6,0.3333,0.9706,0.0,1.0,0.7778
+RES-077,Prompt Engineering - Mock Test,Generative AI & ML,Mock Test,8.0,45.0,5,5.0,0.7778,0.7941,0.0,1.0,1.0
+RES-078,Deadlocks & Banker's Algorithm - Revision Notes,Operating Systems,Revision Notes,5.0,15.0,2,3.6,0.4444,0.9706,0.75,0.25,0.2222
+RES-079,Prompt Engineering - Video Lecture,Generative AI & ML,Video Lecture,1.0,30.0,3,4.5,0.0,0.8824,0.5,0.5,0.7222
+RES-080,Network Security - Revision Notes,Computer Networks,Revision Notes,7.0,15.0,5,3.6,0.6667,0.9706,0.0,1.0,0.2222
+RES-081,Deadlocks & Banker's Algorithm - Video Lecture,Operating Systems,Video Lecture,10.0,45.0,4,3.4,1.0,0.7941,0.25,0.75,0.1111
+RES-082,Evaluation Metrics - Mock Test,Generative AI & ML,Mock Test,8.0,15.0,5,3.3,0.7778,0.9706,0.0,1.0,0.0556
+RES-083,Deadlocks & Banker's Algorithm - Formula Cheat Sheet,Operating Systems,Formula Cheat Sheet,10.0,10.0,3,4.2,1.0,1.0,0.5,0.5,0.5556
+RES-084,ACID & Transactions - Revision Notes,DBMS,Revision Notes,10.0,90.0,4,4.9,1.0,0.5294,0.25,0.75,0.9444
+RES-085,Deadlocks & Banker's Algorithm - Video Lecture,Operating Systems,Video Lecture,6.0,120.0,3,4.4,0.5556,0.3529,0.5,0.5,0.6667
+RES-086,Page Replacement - Video Lecture,Operating Systems,Video Lecture,6.0,15.0,4,4.15,0.5556,0.9706,0.25,0.75,0.5278
+RES-087,Indexing & B+ Trees - Past Year Question Bank,DBMS,Past Year Question Bank,4.0,180.0,3,4.3,0.3333,0.0,0.5,0.5,0.6111
+RES-088,Network Security - Revision Notes,Computer Networks,Revision Notes,5.0,120.0,4,3.4,0.4444,0.3529,0.25,0.75,0.1111
+RES-089,Binary Search Trees - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,1.0,180.0,4,3.4,0.0,0.0,0.25,0.75,0.1111
+RES-090,Deadlocks & Banker's Algorithm - Mock Test,Operating Systems,Mock Test,5.0,180.0,3,3.9,0.4444,0.0,0.5,0.5,0.3889
+RES-091,Greedy Algorithms - Revision Notes,Data Structures & Algorithms,Revision Notes,10.0,180.0,2,4.8,1.0,0.0,0.75,0.25,0.8889
+RES-092,CNN Fine-Tuning - Past Year Question Bank,Generative AI & ML,Past Year Question Bank,5.0,45.0,5,4.2,0.4444,0.7941,0.0,1.0,0.5556
+RES-093,ACID & Transactions - Video Lecture,DBMS,Video Lecture,9.0,180.0,4,4.0,0.8889,0.0,0.25,0.75,0.4444
+RES-094,Prompt Engineering - Revision Notes,Generative AI & ML,Revision Notes,7.0,10.0,3,4.5,0.6667,1.0,0.5,0.5,0.7222
+RES-095,Greedy Algorithms - Past Year Question Bank,Data Structures & Algorithms,Past Year Question Bank,3.0,180.0,5,3.8,0.2222,0.0,0.0,1.0,0.3333
+RES-096,Normalization (1NF-BCNF) - Revision Notes,DBMS,Revision Notes,7.0,20.0,1,4.0,0.6667,0.9412,1.0,0.0,0.4444
+RES-097,Page Replacement - Formula Cheat Sheet,Operating Systems,Formula Cheat Sheet,7.0,60.0,4,4.8,0.6667,0.7059,0.25,0.75,0.8889
+RES-098,TCP/IP & OSI Model - Past Year Question Bank,Computer Networks,Past Year Question Bank,6.0,15.0,1,4.0,0.5556,0.9706,1.0,0.0,0.4444
+RES-099,Page Replacement - Video Lecture,Operating Systems,Video Lecture,6.0,90.0,2,3.6,0.5556,0.5294,0.75,0.25,0.2222
+RES-100,Dynamic Programming - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,7.0,30.0,4,4.8,0.6667,0.8824,0.25,0.75,0.8889
+RES-101,IP Subnetting - Mock Test,Computer Networks,Mock Test,5.0,180.0,2,3.3,0.4444,0.0,0.75,0.25,0.0556
+RES-102,ACID & Transactions - Mock Test,DBMS,Mock Test,5.0,30.0,4,4.7,0.4444,0.8824,0.25,0.75,0.8333
+RES-103,Routing Protocols (RIP/OSPF) - Past Year Question Bank,Computer Networks,Past Year Question Bank,6.0,45.0,1,4.2,0.5556,0.7941,1.0,0.0,0.5556
+RES-104,Prompt Engineering - Video Lecture,Generative AI & ML,Video Lecture,4.0,60.0,2,4.3,0.3333,0.7059,0.75,0.25,0.6111
+RES-105,Dynamic Programming - Past Year Question Bank,Data Structures & Algorithms,Past Year Question Bank,5.0,120.0,1,4.2,0.4444,0.3529,1.0,0.0,0.5556
+RES-106,SQL Joins & Subqueries - Revision Notes,DBMS,Revision Notes,3.0,180.0,3,4.2,0.2222,0.0,0.5,0.5,0.5556
+RES-107,ACID & Transactions - Video Lecture,DBMS,Video Lecture,2.0,120.0,1,3.5,0.1111,0.3529,1.0,0.0,0.1667
+RES-108,ER Modeling - Video Lecture,DBMS,Video Lecture,2.0,90.0,1,3.7,0.1111,0.5294,1.0,0.0,0.2778
+RES-109,Network Security - Mock Test,Computer Networks,Mock Test,6.0,15.0,2,4.0,0.5556,0.9706,0.75,0.25,0.4444
+RES-110,RAG Pipelines - Past Year Question Bank,Generative AI & ML,Past Year Question Bank,8.0,45.0,4,4.15,0.7778,0.7941,0.25,0.75,0.5278
+RES-111,CPU Scheduling - Revision Notes,Operating Systems,Revision Notes,9.0,20.0,4,4.0,0.8889,0.9412,0.25,0.75,0.4444
+RES-112,ER Modeling - Revision Notes,DBMS,Revision Notes,7.0,15.0,4,4.3,0.6667,0.9706,0.25,0.75,0.6111
+RES-113,Greedy Algorithms - Mock Test,Data Structures & Algorithms,Mock Test,4.0,60.0,1,5.0,0.3333,0.7059,1.0,0.0,1.0
+RES-114,Semaphores & Synchronization - Video Lecture,Operating Systems,Video Lecture,4.0,15.0,4,3.4,0.3333,0.9706,0.25,0.75,0.1111
+RES-115,Page Replacement - Revision Notes,Operating Systems,Revision Notes,3.0,30.0,1,4.7,0.2222,0.8824,1.0,0.0,0.8333
+RES-116,Binary Search Trees - Revision Notes,Data Structures & Algorithms,Revision Notes,10.0,10.0,3,4.7,1.0,1.0,0.5,0.5,0.8333
+RES-117,Dynamic Programming - Past Year Question Bank,Data Structures & Algorithms,Past Year Question Bank,3.0,10.0,3,4.6,0.2222,1.0,0.5,0.5,0.7778
+RES-118,Deadlocks & Banker's Algorithm - Mock Test,Operating Systems,Mock Test,9.0,15.0,1,4.1,0.8889,0.9706,1.0,0.0,0.5
+RES-119,RAG Pipelines - Formula Cheat Sheet,Generative AI & ML,Formula Cheat Sheet,1.0,180.0,3,4.0,0.0,0.0,0.5,0.5,0.4444
+RES-120,Indexing & B+ Trees - Past Year Question Bank,DBMS,Past Year Question Bank,8.0,120.0,1,4.8,0.7778,0.3529,1.0,0.0,0.8889
+RES-121,Evaluation Metrics - Formula Cheat Sheet,Generative AI & ML,Formula Cheat Sheet,6.0,90.0,5,4.2,0.5556,0.5294,0.0,1.0,0.5556
+RES-122,Virtual Memory - Revision Notes,Operating Systems,Revision Notes,7.0,120.0,2,3.9,0.6667,0.3529,0.75,0.25,0.3889
+RES-123,DHCP & DNS - Video Lecture,Computer Networks,Video Lecture,5.0,60.0,2,4.4,0.4444,0.7059,0.75,0.25,0.6667
+RES-124,Normalization (1NF-BCNF) - Video Lecture,DBMS,Video Lecture,3.0,180.0,1,4.3,0.2222,0.0,1.0,0.0,0.6111
+RES-125,DHCP & DNS - Past Year Question Bank,Computer Networks,Past Year Question Bank,5.0,45.0,3,3.4,0.4444,0.7941,0.5,0.5,0.1111
+RES-126,Page Replacement - Formula Cheat Sheet,Operating Systems,Formula Cheat Sheet,6.0,15.0,3,4.2,0.5556,0.9706,0.5,0.5,0.5556
+RES-127,Evaluation Metrics - Formula Cheat Sheet,Generative AI & ML,Formula Cheat Sheet,1.0,45.0,1,3.5,0.0,0.7941,1.0,0.0,0.1667
+RES-128,Deadlocks & Banker's Algorithm - Revision Notes,Operating Systems,Revision Notes,10.0,90.0,1,4.15,1.0,0.5294,1.0,0.0,0.5278
+RES-129,Greedy Algorithms - Mock Test,Data Structures & Algorithms,Mock Test,8.0,60.0,2,3.9,0.7778,0.7059,0.75,0.25,0.3889
+RES-130,CPU Scheduling - Revision Notes,Operating Systems,Revision Notes,3.0,10.0,1,3.7,0.2222,1.0,1.0,0.0,0.2778
+RES-131,TCP/IP & OSI Model - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,2.0,60.0,4,3.4,0.1111,0.7059,0.25,0.75,0.1111
+RES-132,IP Subnetting - Revision Notes,Computer Networks,Revision Notes,7.0,10.0,1,3.6,0.6667,1.0,1.0,0.0,0.2222
+RES-133,Routing Protocols (RIP/OSPF) - Past Year Question Bank,Computer Networks,Past Year Question Bank,1.0,120.0,4,3.5,0.0,0.3529,0.25,0.75,0.1667
+RES-134,IP Subnetting - Mock Test,Computer Networks,Mock Test,1.0,90.0,1,4.0,0.0,0.5294,1.0,0.0,0.4444
+RES-135,Indexing & B+ Trees - Video Lecture,DBMS,Video Lecture,2.0,90.0,1,4.9,0.1111,0.5294,1.0,0.0,0.9444
+RES-136,IP Subnetting - Mock Test,Computer Networks,Mock Test,2.0,30.0,4,4.3,0.1111,0.8824,0.25,0.75,0.6111
+RES-137,TCP/IP & OSI Model - Video Lecture,Computer Networks,Video Lecture,3.0,15.0,5,4.3,0.2222,0.9706,0.0,1.0,0.6111
+RES-138,TCP/IP & OSI Model - Revision Notes,Computer Networks,Revision Notes,2.0,20.0,3,3.6,0.1111,0.9412,0.5,0.5,0.2222
+RES-139,Greedy Algorithms - Mock Test,Data Structures & Algorithms,Mock Test,10.0,120.0,5,4.4,1.0,0.3529,0.0,1.0,0.6667
+RES-140,TCP/IP & OSI Model - Mock Test,Computer Networks,Mock Test,2.0,120.0,4,4.3,0.1111,0.3529,0.25,0.75,0.6111
+RES-141,Page Replacement - Mock Test,Operating Systems,Mock Test,8.0,10.0,1,3.9,0.7778,1.0,1.0,0.0,0.3889
+RES-142,Virtual Memory - Formula Cheat Sheet,Operating Systems,Formula Cheat Sheet,6.0,90.0,4,4.2,0.5556,0.5294,0.25,0.75,0.5556
+RES-143,RAG Pipelines - Video Lecture,Generative AI & ML,Video Lecture,10.0,120.0,5,3.5,1.0,0.3529,0.0,1.0,0.1667
+RES-144,IP Subnetting - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,3.0,10.0,2,4.5,0.2222,1.0,0.75,0.25,0.7222
+RES-145,Routing Protocols (RIP/OSPF) - Video Lecture,Computer Networks,Video Lecture,7.0,90.0,3,4.4,0.6667,0.5294,0.5,0.5,0.6667
+RES-146,IP Subnetting - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,7.0,45.0,3,4.5,0.6667,0.7941,0.5,0.5,0.7222
+RES-147,IP Subnetting - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,3.0,60.0,3,4.9,0.2222,0.7059,0.5,0.5,0.9444
+RES-148,Page Replacement - Formula Cheat Sheet,Operating Systems,Formula Cheat Sheet,7.0,60.0,2,4.4,0.6667,0.7059,0.75,0.25,0.6667
+RES-149,Transformers & Attention - Mock Test,Generative AI & ML,Mock Test,9.0,60.0,1,3.9,0.8889,0.7059,1.0,0.0,0.3889
+RES-150,SQL Joins & Subqueries - Revision Notes,DBMS,Revision Notes,3.0,20.0,1,3.7,0.2222,0.9412,1.0,0.0,0.2778
+RES-151,Transformers & Attention - Video Lecture,Generative AI & ML,Video Lecture,10.0,20.0,5,3.9,1.0,0.9412,0.0,1.0,0.3889
+RES-152,Greedy Algorithms - Past Year Question Bank,Data Structures & Algorithms,Past Year Question Bank,7.0,60.0,2,4.9,0.6667,0.7059,0.75,0.25,0.9444
+RES-153,Sorting & Hashing - Revision Notes,Data Structures & Algorithms,Revision Notes,5.0,120.0,2,3.9,0.4444,0.3529,0.75,0.25,0.3889
+RES-154,DHCP & DNS - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,9.0,90.0,2,4.7,0.8889,0.5294,0.75,0.25,0.8333
+RES-155,ACID & Transactions - Formula Cheat Sheet,DBMS,Formula Cheat Sheet,2.0,180.0,1,3.7,0.1111,0.0,1.0,0.0,0.2778
+RES-156,Greedy Algorithms - Past Year Question Bank,Data Structures & Algorithms,Past Year Question Bank,4.0,120.0,3,4.9,0.3333,0.3529,0.5,0.5,0.9444
+RES-157,Normalization (1NF-BCNF) - Video Lecture,DBMS,Video Lecture,4.0,10.0,3,4.9,0.3333,1.0,0.5,0.5,0.9444
+RES-158,Dynamic Programming - Video Lecture,Data Structures & Algorithms,Video Lecture,8.0,20.0,4,4.0,0.7778,0.9412,0.25,0.75,0.4444
+RES-159,Sorting & Hashing - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,9.0,90.0,1,4.6,0.8889,0.5294,1.0,0.0,0.7778
+RES-160,Prompt Engineering - Past Year Question Bank,Generative AI & ML,Past Year Question Bank,2.0,120.0,5,4.2,0.1111,0.3529,0.0,1.0,0.5556
+RES-161,DHCP & DNS - Past Year Question Bank,Computer Networks,Past Year Question Bank,10.0,60.0,2,4.2,1.0,0.7059,0.75,0.25,0.5556
+RES-162,IP Subnetting - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,9.0,180.0,5,4.2,0.8889,0.0,0.0,1.0,0.5556
+RES-163,Routing Protocols (RIP/OSPF) - Past Year Question Bank,Computer Networks,Past Year Question Bank,6.0,15.0,3,3.6,0.5556,0.9706,0.5,0.5,0.2222
+RES-164,TCP/IP & OSI Model - Past Year Question Bank,Computer Networks,Past Year Question Bank,6.0,180.0,3,4.7,0.5556,0.0,0.5,0.5,0.8333
+RES-165,SQL Joins & Subqueries - Revision Notes,DBMS,Revision Notes,6.0,120.0,1,3.7,0.5556,0.3529,1.0,0.0,0.2778
+RES-166,Network Security - Mock Test,Computer Networks,Mock Test,9.0,120.0,3,3.3,0.8889,0.3529,0.5,0.5,0.0556
+RES-167,Page Replacement - Video Lecture,Operating Systems,Video Lecture,2.0,60.0,4,4.8,0.1111,0.7059,0.25,0.75,0.8889
+RES-168,Greedy Algorithms - Mock Test,Data Structures & Algorithms,Mock Test,6.0,180.0,3,4.6,0.5556,0.0,0.5,0.5,0.7778
+RES-169,Sorting & Hashing - Video Lecture,Data Structures & Algorithms,Video Lecture,6.0,15.0,1,3.8,0.5556,0.9706,1.0,0.0,0.3333
+RES-170,Greedy Algorithms - Video Lecture,Data Structures & Algorithms,Video Lecture,8.0,10.0,3,4.3,0.7778,1.0,0.5,0.5,0.6111
+RES-171,CPU Scheduling - Mock Test,Operating Systems,Mock Test,6.0,180.0,2,4.9,0.5556,0.0,0.75,0.25,0.9444
+RES-172,Deadlocks & Banker's Algorithm - Past Year Question Bank,Operating Systems,Past Year Question Bank,4.0,60.0,3,3.9,0.3333,0.7059,0.5,0.5,0.3889
+RES-173,Routing Protocols (RIP/OSPF) - Mock Test,Computer Networks,Mock Test,2.0,20.0,5,3.9,0.1111,0.9412,0.0,1.0,0.3889
+RES-174,Deadlocks & Banker's Algorithm - Mock Test,Operating Systems,Mock Test,9.0,90.0,5,3.4,0.8889,0.5294,0.0,1.0,0.1111
+RES-175,CNN Fine-Tuning - Mock Test,Generative AI & ML,Mock Test,4.0,15.0,2,4.7,0.3333,0.9706,0.75,0.25,0.8333
+RES-176,Page Replacement - Video Lecture,Operating Systems,Video Lecture,2.0,180.0,5,3.7,0.1111,0.0,0.0,1.0,0.2778
+RES-177,Binary Search Trees - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,4.0,15.0,2,4.6,0.3333,0.9706,0.75,0.25,0.7778
+RES-178,CNN Fine-Tuning - Mock Test,Generative AI & ML,Mock Test,9.0,20.0,5,4.8,0.8889,0.9412,0.0,1.0,0.8889
+RES-179,ER Modeling - Mock Test,DBMS,Mock Test,7.0,15.0,2,5.0,0.6667,0.9706,0.75,0.25,1.0
+RES-180,TCP/IP & OSI Model - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,10.0,20.0,2,4.0,1.0,0.9412,0.75,0.25,0.4444
+RES-181,Binary Search Trees - Revision Notes,Data Structures & Algorithms,Revision Notes,3.0,60.0,2,3.8,0.2222,0.7059,0.75,0.25,0.3333
+RES-182,TCP/IP & OSI Model - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,5.0,20.0,3,4.3,0.4444,0.9412,0.5,0.5,0.6111
+RES-183,RAG Pipelines - Revision Notes,Generative AI & ML,Revision Notes,10.0,60.0,5,3.3,1.0,0.7059,0.0,1.0,0.0556
+RES-184,CNN Fine-Tuning - Revision Notes,Generative AI & ML,Revision Notes,10.0,90.0,5,4.4,1.0,0.5294,0.0,1.0,0.6667
+RES-185,DHCP & DNS - Revision Notes,Computer Networks,Revision Notes,7.0,45.0,4,3.3,0.6667,0.7941,0.25,0.75,0.0556
+RES-186,Binary Search Trees - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,3.0,60.0,3,4.5,0.2222,0.7059,0.5,0.5,0.7222
+RES-187,Network Security - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,2.0,60.0,2,4.0,0.1111,0.7059,0.75,0.25,0.4444
+RES-188,DHCP & DNS - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,7.0,30.0,2,4.7,0.6667,0.8824,0.75,0.25,0.8333
+RES-189,Greedy Algorithms - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,8.0,120.0,3,4.1,0.7778,0.3529,0.5,0.5,0.5
+RES-190,Graph Traversals - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,6.0,10.0,1,3.7,0.5556,1.0,1.0,0.0,0.2778
+RES-191,Network Security - Past Year Question Bank,Computer Networks,Past Year Question Bank,2.0,90.0,2,4.8,0.1111,0.5294,0.75,0.25,0.8889
+RES-192,Normalization (1NF-BCNF) - Formula Cheat Sheet,DBMS,Formula Cheat Sheet,9.0,30.0,3,4.2,0.8889,0.8824,0.5,0.5,0.5556
+RES-193,Network Security - Formula Cheat Sheet,Computer Networks,Formula Cheat Sheet,2.0,20.0,1,3.9,0.1111,0.9412,1.0,0.0,0.3889
+RES-194,Graph Traversals - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,9.0,90.0,5,3.3,0.8889,0.5294,0.0,1.0,0.0556
+RES-195,Prompt Engineering - Revision Notes,Generative AI & ML,Revision Notes,10.0,180.0,2,3.8,1.0,0.0,0.75,0.25,0.3333
+RES-196,Network Security - Video Lecture,Computer Networks,Video Lecture,6.0,180.0,5,4.1,0.5556,0.0,0.0,1.0,0.5
+RES-197,IP Subnetting - Mock Test,Computer Networks,Mock Test,10.0,45.0,1,4.3,1.0,0.7941,1.0,0.0,0.6111
+RES-198,Evaluation Metrics - Revision Notes,Generative AI & ML,Revision Notes,1.0,120.0,2,4.1,0.0,0.3529,0.75,0.25,0.5
+RES-199,Dynamic Programming - Formula Cheat Sheet,Data Structures & Algorithms,Formula Cheat Sheet,2.0,30.0,1,4.0,0.1111,0.8824,1.0,0.0,0.4444
+RES-200,Evaluation Metrics - Mock Test,Generative AI & ML,Mock Test,1.0,20.0,5,3.6,0.0,0.9412,0.0,1.0,0.2222
