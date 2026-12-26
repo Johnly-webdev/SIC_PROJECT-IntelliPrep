@@ -1,0 +1,117 @@
+{
+  "important_questions": {
+    "EE": [
+      {
+        "rank": 1,
+        "question": "Calculate National Income and related aggregates from given data.",
+        "topic": "National Income Accounting",
+        "priority": "LOW",
+        "frequency": 0,
+        "years": [],
+        "source_files": [
+          "data/subjects/ee/pyqs/Economics for Engineers (HS-301) — Clean PYQ Pack.pdf"
+        ]
+      },
+      {
+        "rank": 2,
+        "question": "Describe the flow of economic activities in various sectors with suitable diagrams.",
+        "topic": "Circular Flow of Income",
+        "priority": "LOW",
+        "frequency": 0,
+        "years": [],
+        "source_files": [
+          "data/subjects/ee/pyqs/Economics for Engineers (HS-301) — Clean PYQ Pack.pdf"
+        ]
+      },
+      {
+        "rank": 3,
+        "question": "Elaborate various forms of market specifying the demand curve under each form.",
+        "topic": "Market Structures",
+        "priority": "LOW",
+        "frequency": 0,
+        "years": [],
+        "source_files": [
+          "data/subjects/ee/pyqs/Economics for Engineers (HS-301) — Clean PYQ Pack.pdf"
+        ]
+      },
+      {
+        "rank": 4,
+        "question": "Explain Average Cost, Marginal Cost, Economies and Diseconomies of Scale.",
+        "topic": "Costs and Scale of Production",
+        "priority": "LOW",
+        "frequency": 0,
+        "years": [],
+        "source_files": [
+          "data/subjects/ee/pyqs/Economics for Engineers (HS-301) — Clean PYQ Pack.pdf"
+        ]
+      },
+      {
+        "rank": 5,
+        "question": "Explain monetary policy, fiscal policy, inflation, and business cycles.",
+        "topic": "Macroeconomic Policies and Issues",
+        "priority": "LOW",
+        "frequency": 0,
+        "years": [],
+        "source_files": [
+          "data/subjects/ee/pyqs/Economics for Engineers (HS-301) — Clean PYQ Pack.pdf"
+        ]
+      },
+      {
+        "rank": 6,
+        "question": "Explain the concept of Consumer Equilibrium, utility analysis, and indifference curves.",
+        "topic": "Consumer Behavior and Utility",
+        "priority": "LOW",
+        "frequency": 0,
+        "years": [],
+        "source_files": [
+          "data/subjects/ee/pyqs/Economics for Engineers (HS-301) — Clean PYQ Pack.pdf"
+        ]
+      },
+      {
+        "rank": 7,
+        "question": "Explain the difference between Microeconomics and Macroeconomics.",
+        "topic": "Micro vs Macro Economics",
+        "priority": "LOW",
+        "frequency": 0,
+        "years": [],
+        "source_files": [
+          "data/subjects/ee/pyqs/Economics for Engineers (HS-301) — Clean PYQ Pack.pdf"
+        ]
+      },
+      {
+        "rank": 8,
+        "question": "Explain the factors governing Demand and Supply, including the Law of Demand.",
+        "topic": "Demand and Supply",
+        "priority": "LOW",
+        "frequency": 0,
+        "years": [],
+        "source_files": [
+          "data/subjects/ee/pyqs/Economics for Engineers (HS-301) — Clean PYQ Pack.pdf"
+        ]
+      },
+      {
+        "rank": 9,
+        "question": "Explain the Production Possibility Curve (PPC) and its significance in economic decisions.",
+        "topic": "Production Possibility Curve",
+        "priority": "LOW",
+        "frequency": 0,
+        "years": [],
+        "source_files": [
+          "data/subjects/ee/pyqs/Economics for Engineers (HS-301) — Clean PYQ Pack.pdf"
+        ]
+      },
+      {
+        "rank": 10,
+        "question": "What is Demand Forecasting? Explain various techniques of Demand Forecasting with examples.",
+        "topic": "Demand Forecasting",
+        "priority": "LOW",
+        "frequency": 0,
+        "years": [],
+        "source_files": [
+          "data/subjects/ee/pyqs/Economics for Engineers (HS-301) — Clean PYQ Pack.pdf"
+        ]
+      }
+    ]
+  },
+  "crash_sheets": {}
+}
